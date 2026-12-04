@@ -599,3 +599,9 @@ footer .links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
 @media (prefers-color-scheme: dark) { .katozet-tam .btn, .katozet-tam .btn:hover { color: #16121A; } }
 /* Liste sayfası kategori notları */
 .liste .knot { color: var(--ink-soft); line-height: 1.6; margin: 4px 0 14px; }
+
+/* nişan bohçası listesi (2026-12-04) */
+.lst h3 span { color: var(--ink-faint); font-weight: 400; font-size: .8em; }
+.lst td.n { text-align: center; color: var(--ink-faint); }
+.lst .opt { display: inline-block; margin-left: 6px; font-size: 12px; color: var(--ink-faint); border: 1px solid var(--line); border-radius: 999px; padding: 0 7px; }
+@media print { .lst h3 { break-after: avoid; margin: 12px 0 4px; font-size: 15px; color: #000; } .lst .opt { border-color: #999; color: #000; } }
