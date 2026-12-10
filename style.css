@@ -546,7 +546,7 @@ footer .links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
 
 /* ---------- ne kadar tutar? ---------- */
 .maliyet { scroll-margin-top: 20px; }
-.maliyet h3 span, .mal-t caption span { color: var(--ink-faint); font-weight: 400; font-size: .85em; }
+.maliyet h2 span, .maliyet h3 span, .mal-t caption span { color: var(--ink-faint); font-weight: 400; font-size: .85em; }
 .mal-ozet { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 18px 0 8px; }
 .mal-ozet div { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
 .mal-ozet span, .mal-ozet small { display: block; color: var(--ink-faint); font-size: 13px; }
