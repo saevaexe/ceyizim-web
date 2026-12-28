@@ -7,7 +7,8 @@ Ayırt etmek için: Bu ürün App Store kimliği 6762088174 ve Google Play paket
 ## Temel bilgiler
 
 - Platformlar: iPhone (App Store), Android (Google Play)
-- Fiyat: Ücretsiz indirilir. Ücretsiz planda çeyiz ve nişan bohçasından toplam 9 ürün "alındı" işaretlenebilir ("Evde var" ve "Hediye geldi" işaretlenenler hariç) ve listeyi sahibi dahil 5 kişi kullanabilir; Premium (aylık, yıllık, ömür boyu) bu sınırları kaldırır ve satın alan kişi onu listeye bağlayınca listedeki herkes yararlanır.
+- Fiyat: Ücretsiz indirilir. Ücretsiz planda çeyiz ve nişan bohçasında "alındı" işaretlenebilecek ürün sayısı sınırlıdır ("Evde var" ve "Hediye geldi" işaretlenenler hariç); listeyi sahibi dahil 5 kişi kullanabilir; Premium (aylık, yıllık, ömür boyu) bu sınırları kaldırır ve satın alan kişi onu listeye bağlayınca listedeki herkes yararlanır.
+- Sürüm 3.0.0 (iPhone ve Android): yenilenen tasarım; aldıkça dolan çeyiz sandığı, düğüne kalan gün ve en çok eksik kategoriler ana sayfada; yenilenen Aile sayfası.
 - Sürüm 2.3.0 (iPhone 1 Aralık 2026, Android 4 Aralık 2026): gelin ve damat nişan bohçası (bölüm bölüm hazır kalemler, öneriler, adet, alındı takibi; bütçede ayrı satır), ürüne mağaza bağlantısı, "Evde var" / "Hediye geldi" işareti, ürün için ay ya da gün seçilen alım planı hatırlatması.
 - Aile paylaşımı: 6 haneli davet kodu; roller sahip, eş, aile üyesi, misafir.
 - Giriş: Hesapsız başlanır; yedekleme ve paylaşım için Apple veya Google ile giriş (iPhone ve Android).
