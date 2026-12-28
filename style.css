@@ -510,6 +510,7 @@ footer .links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
 
 /* ---------- çeyiz listesi sayfası ---------- */
 .liste .dl { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; margin: 18px 0 22px; }
+.liste .dl .btn + .btn { margin-top: 8px; }
 .liste .dl p { margin: 10px 0 0; font-size: 15px; }
 .liste .btn { display: inline-block; background: var(--rose-deep); color: #fff; border: none; border-radius: 999px; padding: 10px 18px; font-weight: 600; text-decoration: none; }
 .liste .btn:hover { opacity: .9; color: #fff; }
